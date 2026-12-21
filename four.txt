@@ -1,3 +1,7 @@
 four
 oigdcouefo
+<<<<<<< HEAD
 444
+=======
+4444
+>>>>>>> staging
