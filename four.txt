@@ -1,12 +1,3 @@
 four
-oigdcouefo
-<<<<<<< HEAD
+oigdcouefo=
 4444
-
-=======
-<<<<<<< HEAD
-444
-=======
-4444
->>>>>>> staging
->>>>>>> development
